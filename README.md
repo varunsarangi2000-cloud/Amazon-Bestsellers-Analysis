@@ -87,7 +87,8 @@ The dashboard includes
 
 ### Dashboard Preview
 
-![Amazon Bestsellers Dashboard](Dashboard.png)
+![Amazon Bestsellers Dashboard](<img width="1417" height="803" alt="Screenshot 2026-12-19 144849" src="https://github.com/user-attachments/assets/6ffd32d3-5198-4fd6-8da6-34aeec37807e" />
+)
 
 ## 📁 Project Structure
 
